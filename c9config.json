@@ -1,0 +1,38 @@
+{
+  "mode": "mouse",
+  "speed": 700,
+  "scroll_speed": 12,
+  "curve": 1.5,
+  "invert_x": false,
+  "invert_y": true,
+  "deadzone": 0.08,
+  "scroll_from_z": true,
+  "axis_keys": {
+    "X": [
+      "a",
+      "d"
+    ],
+    "Y": [
+      "w",
+      "s"
+    ],
+    "Z": [
+      "q",
+      "e"
+    ]
+  },
+  "buttons": {
+    "b1": {
+      "source": "byte7.0",
+      "mouse": "left",
+      "key": "space",
+      "gpad": "a"
+    },
+    "b2": {
+      "source": "byte7.1",
+      "mouse": "right",
+      "key": "e",
+      "gpad": "b"
+    }
+  }
+}

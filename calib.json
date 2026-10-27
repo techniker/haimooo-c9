@@ -1,0 +1,20 @@
+{
+  "X": {
+    "center": 512,
+    "min": 0,
+    "max": 1023,
+    "deadzone": 0.08
+  },
+  "Y": {
+    "center": 512,
+    "min": 0,
+    "max": 905,
+    "deadzone": 0.08
+  },
+  "Z": {
+    "center": 512,
+    "min": 512,
+    "max": 1023,
+    "deadzone": 0.08
+  }
+}
